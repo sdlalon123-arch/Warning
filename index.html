@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System Security Warning!</title>
+    <style>
+        body {
+            background-color: black;
+            color: #ff0000;
+            font-family: 'Courier New', Courier, monospace;
+            text-align: center;
+            padding-top: 20%;
+            overflow: hidden;
+        }
+        h1 {
+            font-size: 3rem;
+            animation: blink 0.5s infinite;
+        }
+        @keyframes blink {
+            0% { opacity: 1; }
+            50% { opacity: 0; }
+            100% { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>⚠️ ALERT! SYSTEM HACKED! ⚠️</h1>
+    <p>All your files are being encrypted...</p>
+
+    <script>
+        function prankLoop() {
+            alert("alert! Your System has been Hacked...");
+            setTimeout(prankLoop, 100);
+        }
+        
+        window.onload = function() {
+            prankLoop();
+        };
+    </script>
+</body>
+</html>
